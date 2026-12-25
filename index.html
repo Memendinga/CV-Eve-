@@ -79,6 +79,21 @@ section{padding-top:48px}
 .card li::marker{color:var(--brass)}
 .card p{margin:4px 0 0;color:var(--muted);font-size:15px}
 
+/* Mes entreprises */
+.firms{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.firm{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 2px 10px rgba(22,35,31,.05)}
+.firm .logo{height:132px;display:grid;place-items:center;padding:16px 24px;background:#fff;border-bottom:1px solid var(--line)}
+.firm .logo img{max-width:100%;max-height:100px;width:auto;height:auto;display:block}
+.firm .txt{padding:20px 24px 24px;display:flex;flex-direction:column;flex:1}
+.firm h3{font-size:18px;font-weight:600;line-height:1.35}
+.firm .kind{font-size:14px;font-weight:600;color:var(--accent);margin:2px 0 0}
+.firm .desc{margin:8px 0 18px;color:var(--muted);font-size:15px}
+.firm .acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--accent);border:1px solid var(--accent);color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--accent)}
+.btn:hover{background:var(--navy);color:#fff}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
 .skills{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px}
 .skill h3{font-size:16px;font-weight:600}
 .skill p{margin:4px 0 0;color:var(--muted);font-size:15px}
@@ -94,7 +109,7 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
   .facts{grid-template-columns:1fr 1fr;row-gap:24px}
   .facts div:nth-child(3){border-left:0;padding-left:0}
   .entry{grid-template-columns:1fr;gap:6px}
-  .engagements,.skills{grid-template-columns:1fr}
+  .engagements,.skills,.firms{grid-template-columns:1fr}
   .card.main{grid-row:auto}
 }
 @media (prefers-reduced-motion:no-preference){
@@ -131,6 +146,48 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
   <section>
     <div class="sec-title"><h2>Profil</h2><span class="rule"></span></div>
     <p class="lead">Entrepreneure implantée en République du Congo depuis 2012, formée en finance et passée par le crédit, l’assurance et la gestion en France. Fondatrice d’activités dans le travail temporaire, l’immobilier, l’imprimerie et l’agriculture, elle associe gestion d’entreprise, développement commercial et conduite d’opérations sur le terrain. À la tête de REC 242, elle met cette expérience au service des échanges entre entrepreneurs et de programmes adaptés à leurs besoins.</p>
+  </section>
+
+  <section id="entreprises">
+    <div class="sec-title"><h2>Mes entreprises</h2><span class="rule"></span></div>
+    <div class="firms">
+      <article class="firm">
+        <div class="logo"><img src="img/logo-focus-service.jpg" alt="Logo Focus Service"></div>
+        <div class="txt">
+          <h3>Focus Service Immobilier</h3>
+          <p class="kind">Agence immobilière</p>
+          <p class="desc">Vente, achat, location et gestion locative à Brazzaville.</p>
+          <div class="acts"><a class="btn" href="https://focusservice.vercel.app" target="_blank" rel="noopener">Visiter le site</a><a class="btn alt" href="img/affiche-focus-service.jpg" target="_blank" rel="noopener">Voir l’affiche</a></div>
+        </div>
+      </article>
+      <article class="firm">
+        <div class="logo"><img src="img/logo-focus-print.jpg" alt="Logo Focus Service Print"></div>
+        <div class="txt">
+          <h3>Focus Print</h3>
+          <p class="kind">Imprimerie numérique et conseil</p>
+          <p class="desc">Supports de communication, impression et articles personnalisés pour les entreprises et les particuliers.</p>
+          <div class="acts"><a class="btn" href="https://focus-service-print.vercel.app" target="_blank" rel="noopener">Visiter le site</a></div>
+        </div>
+      </article>
+      <article class="firm">
+        <div class="logo"><img src="img/logo-surpriz-box.jpg" alt="Logo Surpriz Box"></div>
+        <div class="txt">
+          <h3>Surpriz Box</h3>
+          <p class="kind">Agence événementielle</p>
+          <p class="desc">Organisation de surprises, location de matériel de fête et goodies pour les entreprises.</p>
+          <div class="acts"><a class="btn" href="https://surprizbox.vercel.app" target="_blank" rel="noopener">Visiter le site</a></div>
+        </div>
+      </article>
+      <article class="firm">
+        <div class="logo"><img src="img/logo-rec242.jpg" alt="Logo REC 242"></div>
+        <div class="txt">
+          <h3>REC 242</h3>
+          <p class="kind">Réseau des Entrepreneurs Congolais</p>
+          <p class="desc">Association qui réunit les entrepreneurs congolais : rencontres, formations et mises en relation.</p>
+          <div class="acts"><a class="btn" href="https://www.rec242.com" target="_blank" rel="noopener">Visiter le site</a></div>
+        </div>
+      </article>
+    </div>
   </section>
 
   <section>
@@ -183,7 +240,7 @@ footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:v
       <article class="entry">
         <div class="when">Depuis 2016<small>Brazzaville</small></div>
         <div>
-          <h3>Fondatrice et dirigeante <span class="org">— Focus Immobilier</span></h3>
+          <h3>Fondatrice et dirigeante <span class="org">— Focus Service Immobilier</span></h3>
           <ul>
             <li>Agence immobilière : vente, achat, location, gestion locative, accompagnement des propriétaires et investisseurs.</li>
             <li>Prospection de biens et de terrains, relation clientèle, coordination de travaux de rénovation, de finition et d’aménagement.</li>
